@@ -3,8 +3,9 @@
 # Variants are weighted by annotated effect (loss-of-function 1.0, splice 0.9,
 # in-frame indel 0.8, missense 0.6, UTR/retained 0.1, unclassified 0.2;
 # synonymous and non-coding excluded). Homozygous alternate genotypes add the
-# full weight to realized load; heterozygous genotypes add half the weight to
-# masked load. Load ratio = realized load / total load.
+# full weight to realized and total load; heterozygous genotypes add half the
+# weight to masked load and the full weight to total load.
+# Load ratio = realized load / total load.
 # Outputs are written to genetic_load_analysis/.
 
 VCF_FILE="snpEff/clean_samples_annotated.vcf.gz"
